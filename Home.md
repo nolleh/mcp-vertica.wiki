@@ -1,34 +1,79 @@
-## v0.1.14 - Documentation and Metadata Improvements
+# About MCP Vertica
 
-### 📝 Documentation Updates
+## Project Overview
 
-This release clarifies that **mcp-vertica is the original and first implementation** of a Vertica MCP server for Model Context Protocol.
+**mcp-vertica** is the **original and first implementation** of a Vertica MCP server for Model Context Protocol.
 
-**What Changed:**
-- ✅ Added project status badges (PyPI, Downloads, MCP Community)
-- ✅ Confirmed listing in [MCP Official Registry](https://github.com/modelcontextprotocol/servers)
-- ✅ Enhanced PyPI metadata with keywords, classifiers, and project URLs
-- ✅ Improved README to highlight first-mover status and production features
+### Key Facts
 
-**Why This Matters:**
-
-Since our initial release, several derivative projects have emerged through forking or porting to other languages. While we fully embrace open source and welcome derivatives under MIT License, we want users to understand the project landscape:
-
-- **Original Implementation**: mcp-vertica was first to market
-- **Production Ready**: Built with enterprise features from day one
-- **Active Maintenance**: Continuous improvements and community support
-- **Proper Attribution**: Transparent about origins and dependencies
-
-**Our Commitment:**
-
-We continue focusing on what matters most:
-- 🚀 Innovation and new features
-- 🔒 Security and reliability
-- 📚 Comprehensive documentation
-- 🤝 Community support
-
-Users should choose tools based on features, maintenance, and fit for their needs. We're confident in delivering the best Vertica MCP experience.
+* 🥇 **First to Market**: Original Python implementation of Vertica MCP Server
+* ✅ **Official Recognition**: Listed in [Model Context Protocol Official Registry](https://github.com/modelcontextprotocol/servers)
+* 🐍 **Python Native**: Built with Python using Fast MCP framework
+* 🏢 **Production Ready**: Enterprise features including connection pooling, security, and Docker support
+* 📦 **Wide Distribution**: Available on [PyPI](https://pypi.org/project/mcp-vertica/) and [Smithery](https://smithery.ai/server/@nolleh/mcp-vertica)
 
 ---
 
-*MIT License allows derivatives - we encourage innovation while maintaining transparency.*
+## Project Origins and Derivatives
+
+Since our initial release, the open-source community has created several derivative projects through forking or porting to other languages (TypeScript, JavaScript, etc.).
+
+### Our Position on Open Source
+
+We **fully embrace open source** and welcome derivatives under the MIT License. The growth of the ecosystem validates the need for Vertica MCP integration.
+
+However, we believe transparency matters:
+
+* **Original Implementation**: mcp-vertica pioneered Vertica integration for MCP
+* **Proper Attribution**: Derivative works should acknowledge their origins
+* **Community Trust**: Clear attribution helps users understand project relationships and make informed choices
+
+### What Makes Us Different
+
+While derivative projects exist, we focus on:
+
+* 🚀 **Continuous Innovation**: Regular feature updates and improvements
+* 🔒 **Security & Reliability**: Production-grade security and error handling
+* 📚 **Comprehensive Documentation**: Clear guides and examples
+* 🤝 **Active Maintenance**: Responsive to issues and community feedback
+* 🏢 **Enterprise Features**: Connection pooling, SSL/TLS, permission management
+
+---
+
+## Choosing the Right Tool
+
+We encourage users to evaluate MCP servers based on:
+
+* ✅ **Feature completeness** and production readiness
+* ✅ **Active maintenance** and community support
+* ✅ **Clear documentation** and support channels
+* ✅ **Transparency** about origins and dependencies
+* ✅ **Language preference** (Python vs TypeScript vs others)
+
+We're confident in delivering the best Vertica MCP experience and welcome comparisons.
+
+---
+
+## Our Commitment
+
+We remain committed to:
+
+* 🚀 **Innovation**: Developing new features and capabilities
+* 🔒 **Quality**: Maintaining production-grade reliability
+* 📚 **Documentation**: Keeping comprehensive, up-to-date guides
+* 🤝 **Community**: Supporting users and welcoming contributions
+* 🌐 **Transparency**: Open development and clear communication
+
+---
+
+## Get Started
+
+* 📖 [Documentation](https://github.com/nolleh/mcp-vertica#readme)
+* 🐛 [Report Issues](https://github.com/nolleh/mcp-vertica/issues)
+* 💬 [Discussions](https://github.com/nolleh/mcp-vertica/discussions)
+* 📦 [PyPI Package](https://pypi.org/project/mcp-vertica/)
+* 🐳 [Docker Image](https://hub.docker.com/r/nolleh/mcp-vertica)
+
+---
+
+_MIT License allows derivatives - we encourage innovation while maintaining transparency._
